@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ella en mi historia</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --color-bg: #fdfaf6;
+      --color-primary: #2e2e2e;
+      --color-accent: #d4a373;
+    }
+    body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      background: var(--color-bg);
+      color: var(--color-primary);
+      line-height: 1.6;
+    }
+    header {
+      background: url('FOTO-PORTADA.jpg') center/cover no-repeat;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      position: relative;
+    }
+    header::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,0.4);
+    }
+    header h1 {
+      position: relative;
+      font-family: 'Playfair Display', serif;
+      font-size: 3em;
+      color: white;
+      z-index: 1;
+      padding: 0 20px;
+      animation: fadeIn 2s ease-out;
+    }
+    section {
+      max-width: 800px;
+      margin: auto;
+      padding: 60px 20px;
+      text-align: center;
+    }
+    section h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2em;
+      margin-bottom: 20px;
+      color: var(--color-accent);
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+      margin-top: 40px;
+    }
+    .gallery-item {
+      position: relative;
+      overflow: hidden;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    }
+    .gallery-item img {
+      width: 100%;
+      display: block;
+      transition: transform 0.5s ease;
+    }
+    .gallery-item:hover img {
+      transform: scale(1.05);
+    }
+.caption {
+  background: rgba(255, 250, 240, 0.85);
+  color: #2e2e2e;
+  font-style: italic;
+  padding: 12px;
+  border-top: 1px solid #ccc;
+}
+
+    footer {
+      background: var(--color-accent);
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+      font-size: 1.2em;
+      font-family: 'Playfair Display', serif;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Vos sos mi historia favorita</h1>
+  </header>
+
+  <section>
+    <h2>Un pedacito de lo que siento</h2>
+    <p>
+      Desde aquel primer momento, supe que había algo distinto en vos.  
+      Tu risa, tu forma de mirar, tu manera de estar.  
+      Esta página es solo un intento de mostrar lo que siento cada vez que pienso en vos.
+    </p>
+  </section>
+
+  <section>
+    <h2>Momentos que guardo en el corazón</h2>
+    <div class="gallery">
+      <div class="gallery-item">
+        <img src="img/campo.jpeg" alt="Momento 1" />
+        <div class="caption">Ese día que fuimos al Campo y pasamos un dia hermoso inolvidable</div>
+      </div>
+      <div class="gallery-item">
+        <img src="img/recital.jpeg" alt="Momento 2" />
+        <div class="caption">Cuando Fuimos a ver mi Banda Favorita</div>
+      </div>
+      <div class="gallery-item">
+        <img src="img/yo.jpeg" alt="Momento 3" />
+        <div class="caption">Risas que me salvan, y noches asi son inolvidables</div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    Gracias por existir. Por ser parte de mi mundo.  
+    Esta página es solo un reflejo de lo que sos para mí: luz, calma, alegría.  
+    <br><br>Con cariño,<br><strong>de Lu</strong>
+  </footer>
+
+</body>
+</html>
